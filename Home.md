@@ -1,4 +1,4 @@
-# Hello, welcome to the Jason + Chatbots wiki!!
+# Hello, welcome to the DialForJaCa wiki!!
 
 On your right, you will find the topics covered here.
 
