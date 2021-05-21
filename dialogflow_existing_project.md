@@ -6,7 +6,7 @@ If you don't already have one, create a `lib` folder at the root of your project
 
 ![](resources/img/folderLib.png)
 
-Download this file [Models.jar](https://github.com/DeboraEngelmann/helloworld_from_jason/blob/master/resources/Models.jar) and save it in the folder `lib`.
+Download this file [Models.jar](https://github.com/smart-pucrs/Dial4JaCa/blob/master/src/resources/Models.jar) and save it in the folder `lib`.
 
 Right-click on the file and select `Build Path/Add to Build Path`.
 
@@ -102,16 +102,16 @@ In `env` create a new package with the name `br.pucrs.smart`
 
 Download the following classes and place them in the newly created package:
 
-**Instead of downloading one class at a time, you can download all the classes mentioned below compressed in this file [classes.zip](https://github.com/DeboraEngelmann/helloworld_from_jason/blob/master/resources/classes.zip) and unzip it to get the classes by transferring them to the folder `br/pucrs/smart`**
+**Instead of downloading one class at a time, you can download all the classes mentioned below compressed in this file [classes.zip](https://github.com/smart-pucrs/Dial4JaCa/blob/master/src/resources/classes.zip) and unzip it to get the classes by transferring them to the folder `br/pucrs/smart`**
 
-- [IntegrationArtifact.java](https://github.com/DeboraEngelmann/helloworld_from_jason/blob/master/env/br/pucrs/smart/IntegrationArtifact.java)
-- [RestAppConfig.java](https://github.com/DeboraEngelmann/helloworld_from_jason/blob/master/env/br/pucrs/smart/RestAppConfig.java)
-- [RestArtifact.java](https://github.com/DeboraEngelmann/helloworld_from_jason/blob/master/env/br/pucrs/smart/RestArtifact.java)
-- [RestImpl.java](https://github.com/DeboraEngelmann/helloworld_from_jason/blob/master/env/br/pucrs/smart/RestImpl.java)
+- [IntegrationArtifact.java](https://github.com/smart-pucrs/Dial4JaCa/blob/master/env/br/pucrs/smart/IntegrationArtifact.java)
+- [RestAppConfig.java](https://github.com/smart-pucrs/Dial4JaCa/blob/master/env/br/pucrs/smart/RestAppConfig.java)
+- [RestArtifact.java](https://github.com/smart-pucrs/Dial4JaCa/blob/master/env/br/pucrs/smart/RestArtifact.java)
+- [RestImpl.java](https://github.com/smart-pucrs/Dial4JaCa/blob/master/env/br/pucrs/smart/RestImpl.java)
 
 Create in `env` a new package with the name `br.pucrs.smart.interfaces`, download the following class, and place it inside it.
 
-- [IAgent.java](https://github.com/DeboraEngelmann/helloworld_from_jason/blob/master/env/br/pucrs/smart/interfaces/IAgent.java)
+- [IAgent.java](https://github.com/smart-pucrs/Dial4JaCa/blob/master/env/br/pucrs/smart/interfaces/IAgent.java)
 
 Create a Jason agent to communicate with Dialogflow and put the following code in it:
 
