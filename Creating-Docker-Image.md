@@ -1,4 +1,4 @@
-# Creating Docker image
+# Creating Docker Image
 
 To install the docker, run the following commands.
 
