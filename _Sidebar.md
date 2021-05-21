@@ -1,13 +1,13 @@
 * **First steps**
-  * [Downloading and configuring integration project](https://github.com/DeboraEngelmann/helloworld_from_jason/wiki/baixando-e-configurando-projeto-de-integracao)
+  * [Downloading and configuring integration project](https://github.com/smart-pucrs/Dial4JaCa/wiki/Downloading-and-configuring-integration-project)
 * **Localhost test**
-  * [Postman](https://github.com/DeboraEngelmann/helloworld_from_jason/wiki/local_postman)
-  * [Pagekite](https://github.com/DeboraEngelmann/helloworld_from_jason/wiki/local_pagekite)
-  * [Ngrok](https://github.com/DeboraEngelmann/helloworld_from_jason/wiki/local_ngrok)
+  * [Postman](https://github.com/smart-pucrs/Dial4JaCa/wiki/Testing-project-locally-with-Postman)
+  * [Pagekite](https://github.com/smart-pucrs/Dial4JaCa/wiki/Testing-project-locally-with-the-pagekite)
+  * [Ngrok](https://github.com/smart-pucrs/Dial4JaCa/wiki/Testing-project-locally-with-ngrok)
 * **Deploy**
-  * [Creating Docker image](https://github.com/DeboraEngelmann/helloworld_from_jason/wiki/imagem_docker)
-  * [Configuring GCP project and uploading application](https://github.com/DeboraEngelmann/helloworld_from_jason/wiki/gcp)
+  * [Creating Docker image](https://github.com/smart-pucrs/Dial4JaCa/wiki/Creating-Docker-Image)
+  * [Configuring GCP project and uploading application](https://github.com/smart-pucrs/Dial4JaCa/wiki/Configuring-GCP-project-and-uploading-application)
 * **Dialogflow**
-  * [Creating intention and configuring fulfillment in Dialogflow](https://github.com/DeboraEngelmann/helloworld_from_jason/wiki/dialogflow_intencao)
+  * [Creating intention and configuring fulfillment in Dialogflow](https://github.com/smart-pucrs/Dial4JaCa/wiki/Creating-intention-and-configuring-fulfillment-in-Dialogflow)
 * **Existing Projects**
-  * [Including integration in your JaCaMo project](https://github.com/DeboraEngelmann/helloworld_from_jason/wiki/dialogflow_projeto_existente)
+  * [Including integration in your JaCaMo project](https://github.com/smart-pucrs/Dial4JaCa/wiki/Including-the-integration-in-your-JaCaMo-project)
