@@ -1,7 +1,7 @@
 {
     "responseId": "d181b9c7-22ae-4bab-bab3-9dfa70310452-5fd6c646",
     "queryResult": {
-        "queryText": "Diga oi ao agente Jason",
+        "queryText": "Say hi to agent Jason",
         "parameters": {},
         "allRequiredParamsPresent": true,
         "fulfillmentText": "Here will be called the Jason agent!",

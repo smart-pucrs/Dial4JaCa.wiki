@@ -1,7 +1,7 @@
 {
   "responseId": "091e9e0b-e7a0-4036-aeed-994f5f43834e-e15c53b8",
   "queryResult": {
-    "queryText": "Testar Contextos",
+    "queryText": "Test Contexts",
     "parameters": {},
     "allRequiredParamsPresent": true,
     "fulfillmentMessages": [

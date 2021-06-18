@@ -35,6 +35,8 @@ docker push gcr.io/<YourProjectId>/chatbot-integration
 
 Access https://console.cloud.google.com/ (make sure the project is selected correctly). In the side menu select the option `Container Registry`.
 
+_NOTE: You need to have billing activated on your account to use GCP._
+
 ![](resources/img/containerRegistry.png)
 
 The container we just loaded will be listed.  
@@ -47,7 +49,7 @@ Click on `Create Service`.
 
 ![](resources/img/criarServico.png)
 
-Name the service, check the option `Allow unauthenticated invocations`, and click `Next`.
+Informe the name of the service and click `Next`.
 
 ![](resources/img/servicoTela1.png)
 
@@ -55,9 +57,14 @@ click in `Select` and look for the image we upload.
 
 ![](resources/img/servicoTela2.png)
 
-Click on `Show advanced settings` and change the amount of `Allocated memory` to 512MB and click `Create`.
+Click on `Show advanced settings` and change the amount of `Allocated memory` to 512MB and click `Next`.
 
 ![](resources/img/servicoTela3.png)
+
+
+Check the option `Allow unauthenticated invocations` and click `Create`.
+
+![](resources/img/servicoTelaNew.png)
 
 On the next screen, when the flag indicating the status is green, the URL will also be available to be copied.
 
