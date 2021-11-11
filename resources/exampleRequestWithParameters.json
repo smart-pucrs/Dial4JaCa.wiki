@@ -1,7 +1,7 @@
 {
   "responseId": "34760a20-2aee-4550-98cc-c14f94c8e7f9-e15c53b8",
   "queryResult": {
-    "queryText": "Meu nome é Debora, eu quero instruir o agente Jason",
+    "queryText": "My name is Debora, I want to instruct agent Jason",
     "parameters": {
       "given-name": "Debora"
     },

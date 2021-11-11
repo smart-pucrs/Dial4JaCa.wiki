@@ -4,10 +4,10 @@ On your right, you will find the topics covered here.
 
 You will need to have installed on your computer:
 * Git
-* Java 11
+* Java >= 8
 * Eclipse >= Oxygen
-* JaCaMo
-* Gradle
+* JaCaMo 0.9
+* Gradle >= 6.8.3
 * Postman
 * Docker
 * SDK GCP
