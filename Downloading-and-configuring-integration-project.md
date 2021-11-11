@@ -8,7 +8,7 @@ In the dialog box select `Git/Projects from Git` and click `Next >`
 
 ![](resources/img/importFromGit.png)
 
-Select the option `Clone URI` and click `Next >` again. In `URI` put the link: https://github.com/DeboraEngelmann/helloworld_from_jason.git and click `Next >`.
+Select the option `Clone URI` and click `Next >` again. In `URI` put the link: https://github.com/smart-pucrs/Dial4JaCa.git and click `Next >`.
 
 ![](resources/img/LinkGit.png)
 

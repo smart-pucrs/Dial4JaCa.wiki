@@ -27,9 +27,12 @@ plugins {
 repositories {
     mavenCentral()
 
-    maven { url "http://jacamo.sourceforge.net/maven2" }
+    maven { 
+        url "http://jacamo.sourceforge.net/maven2"
+        allowInsecureProtocol = true }
     maven { url "https://repo.gradle.org/gradle/libs-releases-local" }
     maven { url "https://jitpack.io" }
+    maven { url "https://jade.tilab.com/maven/"}
     
     flatDir {
        dirs 'lib'
@@ -37,33 +40,33 @@ repositories {
 }
 
 dependencies {
-	compile group: 'org.jacamo' , name: 'jacamo'   , version: '0.9-SNAPSHOT'  , changing: true , transitive: true
+	implementation group: 'org.jacamo' , name: 'jacamo'   , version: '0.9-SNAPSHOT'  , changing: true , transitive: true
 
-	compile 'org.jason-lang:jason:2.5-SNAPSHOT'
-	compile 'javax.xml.bind:jaxb-api:+'
+	implementation 'org.jason-lang:jason:2.5-SNAPSHOT'
+	implementation 'javax.xml.bind:jaxb-api:+'
 	
 		
-	compile 'org.glassfish.jersey.containers:jersey-container-servlet:2.29.1'
-	compile 'org.glassfish.jersey.containers:jersey-container-servlet-core:2.29.1'
-	compile 'org.glassfish.jersey.inject:jersey-hk2:2.29.1'
-	compile group: 'org.glassfish.jersey', name: 'jersey-bom', version: '2.29.1', ext: 'pom'
+	implementation 'org.glassfish.jersey.containers:jersey-container-servlet:2.29.1'
+	implementation 'org.glassfish.jersey.containers:jersey-container-servlet-core:2.29.1'
+	implementation 'org.glassfish.jersey.inject:jersey-hk2:2.29.1'
+	implementation group: 'org.glassfish.jersey', name: 'jersey-bom', version: '2.29.1', ext: 'pom'
 
-	compile 'org.glassfish.jersey.core:jersey-server:2.29.1'
-	compile 'org.glassfish.jersey.core:jersey-client:2.29.1'
-	compile 'org.glassfish.jersey.media:jersey-media-multipart:2.29.1'
+	implementation 'org.glassfish.jersey.core:jersey-server:2.29.1'
+	implementation 'org.glassfish.jersey.core:jersey-client:2.29.1'
+	implementation 'org.glassfish.jersey.media:jersey-media-multipart:2.29.1'
 
-	compile 'org.glassfish.jersey.media:jersey-media-json-jackson:2.29.1'
+	implementation 'org.glassfish.jersey.media:jersey-media-json-jackson:2.29.1'
 
 	// containers:
-	compile 'org.glassfish.jersey.containers:jersey-container-grizzly2-http:2.29.1'
-	compile 'org.glassfish.grizzly:grizzly-http-server:2.4.4'
+	implementation 'org.glassfish.jersey.containers:jersey-container-grizzly2-http:2.29.1'
+	implementation 'org.glassfish.grizzly:grizzly-http-server:2.4.4'
 	
-	compile 'org.apache.zookeeper:zookeeper:3.5.4-beta'
-	compile 'org.apache.curator:curator-framework:4.0.1'
-	compile 'org.apache.curator:curator-x-async:4.0.1'
+	implementation 'org.apache.zookeeper:zookeeper:3.5.4-beta'
+	implementation 'org.apache.curator:curator-framework:4.0.1'
+	implementation 'org.apache.curator:curator-x-async:4.0.1'
 	
 
-	compile 'com.google.code.gson:gson:2.8.5'
+	implementation 'com.google.code.gson:gson:2.8.5'
 	
 	implementation 'com.github.eishub:eis:v0.6.2'
 	
@@ -96,42 +99,103 @@ It may take some time to synchronize.
 
 ![](resources/img/addGradleNature.png)
 
-In `env` create a new package with the name `br.pucrs.smart`
+In `env` create a new package with the name `br.pucrs.smart.Dial4JaCa`
 
 ![](resources/img/newPackage.png)
 
 Download the following classes and place them in the newly created package:
 
-**Instead of downloading one class at a time, you can download all the classes mentioned below compressed in this file [classes.zip](https://github.com/smart-pucrs/Dial4JaCa/blob/master/src/resources/classes.zip) and unzip it to get the classes by transferring them to the folder `br/pucrs/smart`**
+**Instead of downloading one class at a time, you can download all the classes mentioned below compressed in this file [classes.zip](https://github.com/smart-pucrs/Dial4JaCa/blob/master/src/resources/classes.zip) and unzip it to get the classes by transferring them to the folder `br/pucrs/smart/Dial4JaCa`**
 
-- [IntegrationArtifact.java](https://github.com/smart-pucrs/Dial4JaCa/blob/master/env/br/pucrs/smart/IntegrationArtifact.java)
-- [RestAppConfig.java](https://github.com/smart-pucrs/Dial4JaCa/blob/master/env/br/pucrs/smart/RestAppConfig.java)
-- [RestArtifact.java](https://github.com/smart-pucrs/Dial4JaCa/blob/master/env/br/pucrs/smart/RestArtifact.java)
-- [RestImpl.java](https://github.com/smart-pucrs/Dial4JaCa/blob/master/env/br/pucrs/smart/RestImpl.java)
+- [Dial4JaCaArtifact.java](https://github.com/smart-pucrs/Dial4JaCa/blob/master/src/env/br/pucrs/smart/Dial4JaCa/Dial4JaCaArtifact.java)
+- [RestAppConfig.java](https://github.com/smart-pucrs/Dial4JaCa/blob/master/src/env/br/pucrs/smart/Dial4JaCa/RestAppConfig.java)
+- [RestArtifact.java](https://github.com/smart-pucrs/Dial4JaCa/blob/master/src/env/br/pucrs/smart/Dial4JaCa/RestArtifact.java)
+- [RestImpl.java](https://github.com/smart-pucrs/Dial4JaCa/blob/master/src/env/br/pucrs/smart/Dial4JaCa/RestImpl.java)
 
-Create in `env` a new package with the name `br.pucrs.smart.interfaces`, download the following class, and place it inside it.
+Create in `env` a new package with the name `br.pucrs.smart.Dial4JaCa.interfaces`, download the following class, and place it inside it.
 
-- [IAgent.java](https://github.com/smart-pucrs/Dial4JaCa/blob/master/env/br/pucrs/smart/interfaces/IAgent.java)
+- [IAgent.java](https://github.com/smart-pucrs/Dial4JaCa/blob/master/src/env/br/pucrs/smart/Dial4JaCa/interfaces/IAgent.java)
 
 Create a Jason agent to communicate with Dialogflow and put the following code in it:
 
 ```
-+request(Req)
+!start.
+
+/* 
+ * 
+ * Plans to communicate with Dialogflow
+ * 
+ */
++request(RequestedBy, ResponseId, IntentName, Params, Contexts)
 	:true
 <-
-	.print("Request received ",Req," from dialog");
-	!responder(Req);
+	.print("Request received ",IntentName," of Dialogflow");
+	!responder(RequestedBy, ResponseId, IntentName, Params, Contexts);
 	.
 	
-+!responder(Req)
-	: (Req == "Call Jason Agent")
++!responder(RequestedBy, ResponseId, IntentName, Params, Contexts)
+	: (IntentName == "Call Jason Agent")
 <-
-	reply("Hello, I am your agent Jason, can I help you?");
+	reply("Hello, I am your Jason agent, how can I help you?");
 	.
-+!responder(Req)
+
+	
++!responder(RequestedBy, ResponseId, IntentName, Params, Contexts)
+	: (IntentName == "Call Intent By Event")
+<-
+	replyWithEvent("Answering with an event", "testEvent");
+	.
+
++!responder(RequestedBy, ResponseId, IntentName, Params, Contexts)
+	: (IntentName == "Intent Called By Event")
+<-
+	reply("Answering to an intention called by an event");
+	.
+	
++!responder(RequestedBy, ResponseId, IntentName, Params, Contexts)
+	: (IntentName == "Call With Contexts and Parameters")
+<-
+	.print("The contexts and parameters will be listed below.");
+	!printContexts(Contexts);
+	!printParameters(Params);
+	reply("Hello, I'm your Jason agent, I received your contexts and parameters");
+	.
+	
++!responder(RequestedBy, ResponseId, IntentName, Params, Contexts)
+	: (IntentName == "Call With Contexts")
+<-
+	.print("The contexts will be listed below.");
+	!printContexts(Contexts);
+	reply("Hello, I am your Jason agent, I received your contexts");
+	.
+	
++!responder(RequestedBy, ResponseId, IntentName, Params, Contexts)
+	: (IntentName == "Reply With Context")
+<-
+	.print("The context will be created next.");
+	contextBuilder(ResponseId, "test context", "1", Context);
+	.print("Context created: ", Context);
+	replyWithContext("Hello, I am your Jason agent, and I am responding with context", Context);
+	.
+	
++!responder(RequestedBy, ResponseId, IntentName, Params, Contexts)
 	: true
 <-
 	reply("Sorry, I do not recognize this intention");
+	.
+
++!printContexts([]).
++!printContexts([Context|List])
+<-
+	.print(Context);
+	!printContexts(List);
+	.
+
++!printParameters([]).
++!printParameters([Param|List])
+<-
+	.print(Param)
+	!printParameters(List)
 	.
 	
 +!hello
@@ -140,23 +204,32 @@ Create a Jason agent to communicate with Dialogflow and put the following code i
     .print("hello world");
     .
 
++!start 
+	: true 
+<- 
+	.print("Sample agent enabled.")
+	.
+
+
 { include("$jacamoJar/templates/common-cartago.asl") }
 { include("$jacamoJar/templates/common-moise.asl") }
+
 ```
 
 Include your new agent, communication artifact, and server in your file `.jcm`
 
 ex.
 ```
-  agent communicating_agent:communicating_agent.asl{
-    focus: integration
-  }
+  agent sample_agent:sample_agent.asl{
+    	focus: dial4JaCa
+    	goals: hello
+    }
     
 	workspace wp{
-		artifact integration:br.pucrs.smart.IntegrationArtifact
+		artifact dial4JaCa:br.pucrs.smart.Dial4JaCa.Dial4JaCaArtifact
 	}
 	
-	platform: br.pucrs.smart.RestArtifact("--main 2181 --restPort 8080")
+	platform: br.pucrs.smart.Dial4JaCa.RestArtifact("--main 2181 --restPort 8080")
 
 ```
 

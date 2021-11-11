@@ -5,7 +5,7 @@ On your right, you will find the topics covered here.
 You will need to have installed on your computer:
 * Git
 * Java 11
-* Eclipse - Oxygen ou superior
+* Eclipse >= Oxygen
 * JaCaMo
 * Gradle
 * Postman

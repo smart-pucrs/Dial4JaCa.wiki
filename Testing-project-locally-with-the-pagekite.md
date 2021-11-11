@@ -32,7 +32,7 @@ To see how to create dialogflow intentions click [here](#criando-intenção-e-co
 
 Now, you can now make calls directly from your chatbot in Dialogflow to your agent Jason running on your machine. 
 
-#### Links Úteis
+#### Useful links
 - http://pagekite.net/
 - http://pagekite.net/downloads
 - http://pagekite.net/support/quickstart/#firstrun
